@@ -1,7 +1,5 @@
 # Github readme formatting styles put together by me
 
-@octocat
-See issue #123    
 > [!WARNING]
 > Many of the styles here dont work during developemnt. Instead only on github. And this needs to be viewed in to see the right results.
 
@@ -151,15 +149,15 @@ Alt-H2
 
 ### Plain links
 
-| name                             | code                                                       | result                                                   |
-| -------------------------------- | ---------------------------------------------------------- | -------------------------------------------------------- |
-| links                            | `[Normal Links with text](https://pages.github.com/)`      | [Normal Links with text](https://pages.github.com/)      |
-|                                  | `<a href='https://pages.github.com/'>links using html</a>` | <a href='https://pages.github.com/'>links using html</a> |
-|                                  | `<http://www.example.com> `                                | <http://www.example.com>                                 |
-|                                  | `http://www.example.com `                                  | http://www.example.com                                   |
-| section links                    | `[Link to sections](#sample-section) `                     | [Link to sections](#sample-section)                      |
-| reference links to mention users | ` @octocat`                                                | @octocat                                                 |
-| reference links to issue PRs     | `  See issue #123`                                         | See issue #123                                           |
+| name          | code                                                       | result                                                   |
+| ------------- | ---------------------------------------------------------- | -------------------------------------------------------- |
+| links         | `[Normal Links with text](https://pages.github.com/)`      | [Normal Links with text](https://pages.github.com/)      |
+|               | `<a href='https://pages.github.com/'>links using html</a>` | <a href='https://pages.github.com/'>links using html</a> |
+|               | `<http://www.example.com> `                                | <http://www.example.com>                                 |
+|               | `http://www.example.com `                                  | http://www.example.com                                   |
+| section links | `[Link to sections](#sample-section) `                     | [Link to sections](#sample-section)                      |
+
+<br>
 
 ### Links with references
 
@@ -196,7 +194,10 @@ Alt-H2
 
 <br>
 
-### footnotes
+
+
+
+### Footnotes
 
 ```md
 - Here is a simple footnote[^1].
@@ -829,184 +830,36 @@ endsolid
 
 ## Math Expressions
 
-### 1. **Write Inline Mathematical Expressions Using `$`**
+| name                                                         | code                                                                                                                  | result                                                                                                             |
+| ------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| expression using delimiters`$`                               | `$\sqrt{3x-1}+(1+x)^2$`                                                                                               | $\sqrt{3x-1}+(1+x)^2$                                                                                              |
+| expression inlineusing delimiters `$` and backticks          | `` $`\sqrt{3x-1}+(1+x)^2`$ ``                                                                                         | $`\sqrt{3x-1}+(1+x)^2`$                                                                                            |
+| Block Mathematical Expressions Using `$$`                    | ` $$\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)$$` | $$\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)$$ |
+| Display a Dollar Sign Inside a Math Expression Using `\`     | `` $`\sqrt{\$4}`$ ``                                                                                                  | $`\sqrt{\$4}`$                                                                                                     |
+| Display Dollar Sign Outside a Math Expression Using `<span>` | `<span>$</span>100 in half, we calculate $100/2$`                                                                     | <span>$</span>100 in half, we calculate $100/2$                                                                    |
 
-- ```md
-  This sentence uses `$` delimiters to show math inline: $\sqrt{3x-1}+(1+x)^2$
-  ```
-- This sentence uses `$` delimiters to show math inline: $\sqrt{3x-1}+(1+x)^2$
+|
 
----
+<br>
 
-### 2. **Write Inline Mathematical Expressions Using `$` with Backticks**
+### Block Mathematical Expressions Using `math` Code Blocks
 
-- ```md
-  This sentence uses $\` and \`$ delimiters to show math inline: $`\sqrt{3x-1}+(1+x)^2`$
-  ```
-- This sentence uses $\` and \`$ delimiters to show math inline: $`\sqrt{3x-1}+(1+x)^2`$
+````md
+**The Cauchy-Schwarz Inequality**
 
----
+```math
+\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)
+```
+````
 
-### 3. **Write Block Mathematical Expressions Using `$$`**
+**The Cauchy-Schwarz Inequality**
 
-- ```md
-  **The Cauchy-Schwarz Inequality**\
-  $$\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)$$
-  ```
-- **The Cauchy-Schwarz Inequality**\
-  $$\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)$$
-
----
-
-### 4. **Write Block Mathematical Expressions Using `math` Code Blocks**
-
-- ````md
-  **The Cauchy-Schwarz Inequality**
-
-  ```math
-  \left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)
-  ```
-  ````
-
-  ```
-
-  ```
-
-- **The Cauchy-Schwarz Inequality**
-  ```math
-  \left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)
-  ```
-
----
-
-### 5. **Display a Dollar Sign Inside a Math Expression Using `\`**
-
-- ```md
-  This expression uses `\$` to display a dollar sign: $`\sqrt{\$4}`$
-  ```
-- This expression uses `\$` to display a dollar sign: $`\sqrt{\$4}`$
-
----
-
-### 6. **Display a Dollar Sign Outside a Math Expression Using `<span>`**
-
-- ```md
-  To split <span>$</span>100 in half, we calculate $100/2$
-  ```
-- To split <span>$</span>100 in half, we calculate $100/2$
-
-### 1. **Autolink Standard URLs**
-
-- ```md
-  Visit https://github.com
-  ```
-- Visit https://github.com
-
----
-
-### 2. **Autolink Issues and Pull Requests Using Full URL**
-
-- ```md
-  https://github.com/jlord/sheetsee.js/issues/26
-  ```
-- https://github.com/jlord/sheetsee.js/issues/26
-
----
-
-### 3. **Autolink Issues and Pull Requests Using `#` and Issue Number**
-
-- ```md
-  #26
-  ```
-- #26
-
----
-
-### 4. **Autolink Issues and Pull Requests Using `GH-` Prefix**
-
-- ```md
-  GH-26
-  ```
-- GH-26
-
----
-
-### 5. **Autolink Issues and Pull Requests Using `Username/Repository#IssueNumber`**
-
-- ```md
-  jlord/sheetsee.js#26
-  ```
-- jlord/sheetsee.js#26
-
----
-
-### 6. **Autolink Issues and Pull Requests Using `OrgName/Repository#IssueNumber`**
-
-- ```md
-  github-linguist/linguist#4039
-  ```
-- github-linguist/linguist#4039
-
----
-
-### 7. **Autolink Labels from the Same Repository**
-
-- ```md
-  https://github.com/github/docs/labels/enhancement
-  ```
-- https://github.com/github/docs/labels/enhancement
-
----
-
-### 8. **Autolink Commit SHAs Using Full Commit URL**
-
-- ```md
-  https://github.com/jlord/sheetsee.js/commit/a5c3785ed8d6a35868bc169f07e40e889087fd2e
-  ```
-- https://github.com/jlord/sheetsee.js/commit/a5c3785ed8d6a35868bc169f07e40e889087fd2e
-
----
-
-### 9. **Autolink Commit SHAs Using Short SHA**
-
-- ```md
-  a5c3785
-  ```
-- a5c3785
-
----
-
-### 10. **Autolink Commit SHAs Using `User@SHA` Format**
-
-- ```md
-  jlord@a5c3785
-  ```
-- jlord@a5c3785
-
----
-
-### 11. **Autolink Commit SHAs Using `Username/Repository@SHA` Format**
-
-- ```md
-  jlord/sheetsee.js@a5c3785
-  ```
-- jlord/sheetsee.js@a5c3785
-
----
-
-### 12. **Autolink External Resources with Custom Autolinks**
-
-- ```md
-  Example: JIRA-123
-  ```
-- Example: JIRA-123
+```math
+\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)
+```
 
 ## Credits
 
 1. https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
 2. https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting
 3. https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet
-
-```
-
-```
