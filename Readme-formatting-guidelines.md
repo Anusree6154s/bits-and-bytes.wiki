@@ -25,6 +25,17 @@
 
 <br>
 
+## Horizontal rule
+```md
+***
+___
+--- 
+```
+***
+___
+--- 
+<br>
+
 ## Quotes and Alerts
 
 ### Quote using blockquotes
@@ -36,6 +47,16 @@
 > This is a quote using blockquotes
 
 <br>
+
+### Multilevel/fenced quotes
+```md
+> Asia
+>> China
+>>> Beijing
+```
+> Asia
+>> China
+>>> Beijing
 
 ### Multi-line code blocks using triple backticks (` ``` `)
 
@@ -149,13 +170,14 @@ Alt-H2
 
 ### Plain links
 
-| name          | code                                                       | result                                                   |
-| ------------- | ---------------------------------------------------------- | -------------------------------------------------------- |
-| links         | `[Normal Links with text](https://pages.github.com/)`      | [Normal Links with text](https://pages.github.com/)      |
-|               | `<a href='https://pages.github.com/'>links using html</a>` | <a href='https://pages.github.com/'>links using html</a> |
-|               | `<http://www.example.com> `                                | <http://www.example.com>                                 |
-|               | `http://www.example.com `                                  | http://www.example.com                                   |
-| section links | `[Link to sections](#sample-section) `                     | [Link to sections](#sample-section)                      |
+| name          | style                      | code                                                                                 | result                                                                            |
+| ------------- | -------------------------- | ------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------- |
+| links         | inline                     | `[Normal Links with text](https://pages.github.com/)`                                | [Normal Links with text](https://pages.github.com/)                               |
+|               | inline using html          | `<a href='https://pages.github.com/'>links using html</a>`                           | <a href='https://pages.github.com/'>links using html</a>                          |
+|               | inline with arrow brackets | `<http://www.example.com> `                                                          | <http://www.example.com>                                                          |
+|               | plain inline               | `http://www.example.com `                                                            | http://www.example.com                                                            |
+|               | inline with title on hover | `[I'm an inline-style link with title](https://www.google.com "Google's Homepage") ` | [I'm an inline-style link with title](https://www.google.com "Google's Homepage") |
+| section links |                            | `[Link to sections](#sample-section) `                                               | [Link to sections](#sample-section)                                               |
 
 <br>
 
@@ -193,9 +215,6 @@ Alt-H2
 [just the reference]: http://slashdot.org
 
 <br>
-
-
-
 
 ### Footnotes
 
@@ -283,14 +302,34 @@ Alt-H2
 - [ ] Pending task
       <br>
 
+
+
+
+
 ## Media
 
-| name   | code                                                                    | results                                                              |
-| ------ | ----------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| emojis | `:rocket: :tada:`                                                       | :rocket: :tada:                                                      |
-| images | ` ![Image links](https://myoctocat.com/assets/images/base-octocat.svg)` | ![Image links](https://myoctocat.com/assets/images/base-octocat.svg) |
+| name             | code                                                                                      | results                                                                                |
+| ---------------- | ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| emojis           | `:rocket: :tada:`                                                                         | :rocket: :tada:                                                                        |
+| images           | ` ![Image links](https://myoctocat.com/assets/images/base-octocat.svg)`                   | ![Image links](https://myoctocat.com/assets/images/base-octocat.svg)                   |
+| images with html | ` <img align="right" src='https://myoctocat.com/assets/images/base-octocat.svg' width=100 height=100/>` | <img align="right" src='https://myoctocat.com/assets/images/base-octocat.svg' width=100 height=100/> |
+|video links|`<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>`|<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE" target="_blank"><img src="https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>|
+||`[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)`|[![IMAGE ALT TEXT HERE](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png)](https://www.youtube.com/shorts/NsMKvVdEPkw)|
+|embedded videos| `https://www.youtube.com/shorts/NsMKvVdEPkw`|https://www.youtube.com/shorts/NsMKvVdEPkw|
 
 <br>
+
+### Refernce style img
+
+```md
+Reference-style:
+![alt text][image]
+[image]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 2"
+```
+
+![alt text][image]
+
+[image]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 2"
 
 ## Hide/escape content
 
@@ -349,18 +388,20 @@ Let's rename \*our-new-project\* to \*our-old-project\*.
 ### Styling and characters inside tables
 
 ```md
-| Command      | Description                      |
-| ------------ | -------------------------------- |
-| `git status` | List all _new or modified_ files |
-| Backtick     | `                                |
-| Pipe         | \|                               |
+| Command      | Description    |
+| ------------ | -------------- |
+| `git status` | _itallic text_ |
+| Backtick     | `              |
+| Pipe         | \|             |
+| `bold        | **bold text**  |
 ```
 
-| Command      | Description                      |
-| ------------ | -------------------------------- |
-| `git status` | List all _new or modified_ files |
-| Backtick     | `                                |
-| Pipe         | \|                               |
+| Command      | Description    |
+| ------------ | -------------- |
+| `git status` | _itallic text_ |
+| Backtick     | `              |
+| Pipe         | \|             |
+| `bold        | **bold text**  |
 
 <br>
 
