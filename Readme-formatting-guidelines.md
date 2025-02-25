@@ -1,5 +1,6 @@
 # Github readme formatting styles put together by me
 
+
 > [!WARNING]
 > Many of the styles here dont work during developemnt. Instead only on github. And this needs to be viewed in to see the right results.
 
