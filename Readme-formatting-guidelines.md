@@ -19,10 +19,13 @@
 | `  This is a <sup>superscript</sup> text`              | This is a <sup>superscript</sup> text              |
 | `  This is an <ins>underlined</ins> text`              | This is an <ins>underlined</ins> text              |
 | ``  This is `inline` code using backticks``            | This is `inline` code using backticks              |
-| ` ***This text is _itallic_ and bold combined***`      | **_This text is *itallic* and bold combined_**     |
-| ` ***This text is _itallic_ and bold combined***`      | **_This text is *itallic* and bold combined_**     |
-| ` ***This text is _itallic_ and bold combined***`      | **_This text is *itallic* and bold combined_**     |
-| ` ***This text is _itallic_ and bold combined***`      | **_This text is *itallic* and bold combined_**     |
+| ` $${\color{yellow}\text{This is centered and yellow}}$$`  | $${\color{yellow}\text{This is centered and yellow}}$$                |
+| ` ${\color{green}\text{This is green}}$`             | ${\color{green}\text{This is green}}$  |
+| ` <mark>This is highlighted</mark>`      | <mark>This is highlighted</mark>     |
+
+
+
+
 
 <br>
 
@@ -110,6 +113,28 @@ ___
 
 > [!CAUTION]
 > Advises about risks or negative outcomes of certain actions.
+
+<br>
+
+### Diff
+
+````md
+```diff
+- red line
++ green line
+! orange line
+# gray line
+@@ purple line @@
+```
+````
+
+```diff
+- red line
++ green line
+! orange line
+# gray line
+@@ purple line @@
+```
 
 <br>
 
